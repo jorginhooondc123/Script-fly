@@ -3161,5 +3161,3 @@ pcall(function() Window:SelectTab(1) end)
 pcall(function()
 WindUI:Notify({Title = "Tisha's Cleanup Crew", Content = "Tisha's Cleanup Crew loaded", Icon = "check", Duration = 6})
 end)
-
-pupuna
